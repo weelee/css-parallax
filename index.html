@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="end" class="vh-100 overflow-hidden">
+  <head>
+    <title>CSS3 Parallax</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <style>
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #aaa;
+  border-radius: 25rem;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+:root {
+  --font-size-base: 21px;
+  --text-primary: darkslategrey;
+  --text-secondary: mediumslateblue;
+  --font-family-sans-serif: 'Wix Madefor Display', sans-serif;
+  --perspective-1: 100px;
+  --transform-layer-1: translateZ(-1px) scale(2);
+}
+@import url('https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;600&display=swap');
+html { font-size: var(--font-size-base); }
+body { font-family: var(--font-family-sans-serif); color: var(--text-primary); }
+.position-relative { position: relative; }
+.z-0 { z-index: 0; }
+.z-1 { z-index: 1; }
+.z-2 { z-index: 2; }
+.m-0 { margin: 0; }
+.p-0 { padding: 0; }
+.p-3 { padding: 1rem; }
+.py-3 { padding-top: 1rem; padding-bottom: 1rem; }
+.px-3 { padding-right: 1rem; padding-left: 1rem; }
+.my-3 { margin-top: 1rem; margin-bottom: 1rem; }
+.vh-100 { height: 100vh; }
+.overflow-hidden { overflow: hidden; }
+.overflow-auto { overflow: auto; }
+.overflow-x-hidden { overflow-x: hidden; }
+.overflow-y-scroll { overflow-y: scroll; }
+.perspective-1 { perspective: var(--perspective-1); }
+.transform-layer-1 { transform: var(--transform-layer-1); }
+.preserve-3d { transform-style: preserve-3d; }
+.transform-origin-center { transform-origin: center center; }
+.transform-origin-bottom-mid { transform-origin: bottom center; }
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.bg-size-cover { background-size: cover; }
+.container { width: 100%; margin-right: auto; margin-left: auto; padding-right: 1rem; padding-left: 1rem; }
+.text-white { color: #fff; }
+.bg-white { background-color: #fff; }
+.text-glow-black { text-shadow: 0 0 .5rem #000; }
+@media (min-width:576px) {
+  .container { max-width: calc(576px - 3rem); }
+}
+@media (min-width:768px) {
+  .container { max-width: calc(768px - 4rem); }
+}
+/*
+@media (min-width:992px) {
+  .container { max-width: calc(992px - 5rem); }
+}
+@media (min-width:1200px) {
+  .container { max-width: calc(1200px - 6rem); }
+}
+@media (min-width:1440px) {
+  .container { max-width: calc(1440px - 7rem); }
+}
+*/
+    </style>
+  </head>
+
+  <body class="position-relative m-0 vh-100 overflow-x-hidden overflow-y-scroll perspective-1 preserve-3d">
+
+    <div 
+      class="position-relative z-0 bg-size-cover preserve-3d" 
+      style="background-image:url('/img/pknDKwdLs-A.jpg'); transform: translate3d(0, -75%, -100px) scale(2)"
+    >
+      <div class="container p-3">
+        <h1 class="text-white text-glow-black">Testing CSS Parallax Scrolling Fx</h1>
+        <p class="my-3 text-white text-glow-black">Duis mi mauris, pretium eu nibh vel, ultricies elementum ante. Vestibulum varius purus est. Cras tincidunt tortor in erat dictum, at fringilla nulla bibendum. Proin blandit suscipit metus, vestibulum malesuada nisi. Vivamus magna nunc, gravida nec libero eget, sodales tempus nisi. In tempor vestibulum dolor ac egestas. Fusce gravida aliquet posuere. Maecenas at ipsum mauris. Aliquam dapibus sem eros, in mollis turpis porttitor non. Duis felis libero, consectetur non ligula ut, placerat malesuada urna. Integer id turpis odio. Suspendisse interdum ullamcorper magna ut commodo.</p>
+      </div>
+    </div>
+    
+    <div class="position-relative z-1 bg-white preserve-3d py-3">
+      <div class="container px-3">
+        <p class="my-3">Pellentesque luctus neque eget rhoncus vestibulum. Proin gravida at nibh et pretium. Aliquam sed lobortis tortor. Sed vitae sollicitudin libero. Integer at augue blandit, laoreet libero sit amet, tempor odio. Cras gravida dignissim felis ac sollicitudin. Aliquam ex lacus, euismod suscipit sem et, accumsan molestie lorem. In non libero in tellus tempor facilisis ut et ipsum. Nunc vel iaculis nulla, vitae varius magna. Vestibulum et orci tellus. Proin ac vulputate risus, vitae bibendum dui. Ut vel porta nibh. Mauris suscipit pharetra aliquam. Mauris eu commodo leo. Proin tempor odio lacus, eu posuere enim fermentum nec.</p>
+        <p class="my-3">Duis mi mauris, pretium eu nibh vel, ultricies elementum ante. Vestibulum varius purus est. Cras tincidunt tortor in erat dictum, at fringilla nulla bibendum. Proin blandit suscipit metus, vestibulum malesuada nisi. Vivamus magna nunc, gravida nec libero eget, sodales tempus nisi. In tempor vestibulum dolor ac egestas. Fusce gravida aliquet posuere. Maecenas at ipsum mauris. Aliquam dapibus sem eros, in mollis turpis porttitor non. Duis felis libero, consectetur non ligula ut, placerat malesuada urna. Integer id turpis odio. Suspendisse interdum ullamcorper magna ut commodo.</p>
+        <p class="my-3">Curabitur quis arcu vitae arcu laoreet tempor. Duis ornare tellus vitae velit rhoncus, at tristique orci mattis. Aenean laoreet diam ac orci vestibulum vestibulum. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis consectetur sodales nibh, non posuere erat auctor at. Suspendisse feugiat, leo in sagittis varius, mi magna consequat sem, vitae tristique ex mauris quis leo. Duis posuere finibus libero, sit amet bibendum orci auctor eu. Nunc ipsum tellus, sodales posuere tempus quis, ornare non urna. Proin luctus dapibus est, a sollicitudin nisi lobortis ut.</p>
+      </div>
+    </div>
+
+    <div class="position-relative z-1 bg-white preserve-3d py-3">
+      <div class="container px-3">
+        <p class="my-3">In pretium sem non magna porta, sit amet mollis justo consequat. Curabitur eget nibh laoreet augue imperdiet porttitor. Maecenas mollis nunc vitae placerat consequat. Mauris eget malesuada augue. In lorem ex, auctor ut diam vitae, egestas gravida ante. Nulla facilisi. Duis semper mauris quis arcu egestas, eget sollicitudin tellus tempor. Nunc tortor ligula, placerat ac fermentum vel, varius et magna. Praesent vestibulum ligula lacus, a ullamcorper urna commodo quis. Proin purus lectus, gravida et lobortis id, lobortis vel turpis. Vestibulum ultricies ipsum ac quam pretium tincidunt. Donec ex erat, accumsan id odio vel, ultrices tincidunt ante.</p>
+        <p class="my-3">Donec augue lacus, sagittis ac felis ac, aliquet lacinia mauris. Nunc finibus iaculis aliquam. Phasellus est nisi, finibus vitae venenatis ut, bibendum quis augue. Sed eleifend a odio sed commodo. Integer et nunc et erat condimentum tristique vitae eu orci. Fusce dignissim enim vel tristique suscipit. Proin a gravida lectus. In vitae tristique arcu. Maecenas vulputate risus eu sagittis interdum. Sed et sapien eu quam auctor tempus. Etiam quis neque molestie, consequat erat in, dictum nunc. Sed accumsan felis quis tortor mattis vehicula. Suspendisse suscipit tellus quis diam tempor malesuada.</p>
+        <p class="my-3">In convallis lectus sed finibus pharetra. Etiam rhoncus, odio eu vulputate dignissim, nisi nibh mattis elit, vitae ultrices dolor dolor vel ligula. Donec ex enim, eleifend vitae ultrices eget, sagittis sit amet tortor. In eget porttitor erat. Maecenas luctus, odio non condimentum faucibus, leo est porttitor dolor, quis ultrices sem dui quis augue. Nullam sed erat quis libero molestie placerat. Sed malesuada condimentum gravida. Aliquam fringilla orci in massa pretium, ac porttitor felis laoreet. Donec fermentum eros magna, id euismod nulla viverra in. In posuere sagittis mattis. Phasellus vehicula ornare est ut mollis. Duis justo eros, sollicitudin non augue eu, sodales tincidunt ipsum. Nunc eget leo eget odio porta malesuada. Nulla volutpat orci est, ac efficitur libero lacinia vitae. Phasellus eu augue felis. Donec vitae commodo ante.</p>
+      </div>
+    </div>
+
+  </body>
+</html>
